@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Yashasvi-rai/leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Yashasvi-rai/leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Yashasvi-rai/leetcode/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Yashasvi-rai/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Yashasvi-rai/leetcode/tree/master/0046-permutations) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Yashasvi-rai/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -423,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Yashasvi-rai/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Yashasvi-rai/leetcode/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Yashasvi-rai/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Yashasvi-rai/leetcode/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/Yashasvi-rai/leetcode/tree/master/0077-combinations) |

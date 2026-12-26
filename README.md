@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Yashasvi-rai/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/Yashasvi-rai/leetcode/tree/master/0048-rotate-image) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Yashasvi-rai/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0139-word-break](https://github.com/Yashasvi-rai/leetcode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Yashasvi-rai/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Yashasvi-rai/leetcode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Yashasvi-rai/leetcode/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/Yashasvi-rai/leetcode/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/Yashasvi-rai/leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Yashasvi-rai/leetcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Yashasvi-rai/leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Yashasvi-rai/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -552,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Yashasvi-rai/leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Yashasvi-rai/leetcode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/Yashasvi-rai/leetcode/tree/master/0048-rotate-image) |
 | [1260-shift-2d-grid](https://github.com/Yashasvi-rai/leetcode/tree/master/1260-shift-2d-grid) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Yashasvi-rai/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Minimax

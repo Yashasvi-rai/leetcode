@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Yashasvi-rai/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Yashasvi-rai/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0047-permutations-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Yashasvi-rai/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0139-word-break](https://github.com/Yashasvi-rai/leetcode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Yashasvi-rai/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Yashasvi-rai/leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Yashasvi-rai/leetcode/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0047-permutations-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Yashasvi-rai/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Yashasvi-rai/leetcode/tree/master/0645-set-mismatch) |
 | [0720-longest-word-in-dictionary](https://github.com/Yashasvi-rai/leetcode/tree/master/0720-longest-word-in-dictionary) |
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Yashasvi-rai/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Yashasvi-rai/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Yashasvi-rai/leetcode/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Yashasvi-rai/leetcode/tree/master/0077-combinations) |
 | [0093-restore-ip-addresses](https://github.com/Yashasvi-rai/leetcode/tree/master/0093-restore-ip-addresses) |
 | [0301-remove-invalid-parentheses](https://github.com/Yashasvi-rai/leetcode/tree/master/0301-remove-invalid-parentheses) |
